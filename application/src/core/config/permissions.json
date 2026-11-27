@@ -1,0 +1,16 @@
+{
+  "admin":{
+    "/api/v1/me": ["read"],
+    "/api/v1/admin": ["read", "write", "delete"],
+    "/api/v1/some": ["read", "write", "delete"]
+  },
+  "user": {
+    "/api/v1/me": ["read"],
+    "/api/v1/refresh": ["write"]
+  },
+  "guest": {
+    "/api/v1/some": ["read", "write"],
+    "/api/v1/register": ["write"],
+    "/api/v1/token": ["write"]
+  }
+}

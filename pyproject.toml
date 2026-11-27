@@ -1,0 +1,12 @@
+[project]
+name = "fastapicourselesson23"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[all]>=0.165.0",
+    "passlib[argon2]>=1.9.5",
+    "pyjwt>=2.15.1",
+    "slowapi>=0.1.10",
+]
