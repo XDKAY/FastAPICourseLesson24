@@ -4,8 +4,8 @@ from slowapi.util import get_remote_address
 
 __all__ = (
     "RateLimitExceeded",
-    "limiter",
     "_rate_limit_exceeded_handler",
+    "limiter",
 )
 
 

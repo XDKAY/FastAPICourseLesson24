@@ -7,6 +7,8 @@ from application.src.auth.docs import auth_docs
 from application.src.core.config.settings import settings
 from application.src.dependencies.guard import production
 
+__all__ = ("router", )
+
 router = APIRouter(
     include_in_schema=False,
     dependencies=[Depends(production), Depends(auth_docs)],

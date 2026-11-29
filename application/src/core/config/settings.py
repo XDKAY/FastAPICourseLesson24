@@ -10,7 +10,7 @@ __all__ = ("settings", )
 
 
 class AppSettings(BaseModel):
-    title: str = "FastAPI Course Lesson 23"
+    title: str = "FastAPI Course Lesson 24"
 
     mode: Literal["PROD", "DEV"]
 
@@ -44,9 +44,18 @@ class TokenSettings(BaseModel):
 
 
 @dataclass(frozen=True)
+class RoleRateLimit:
+    guest: str = "5/minute"
+    user: str = "20/minute"
+    admin: str = "1000/minute"
+
+
+@dataclass(frozen=True)
 class EndpointRateLimit:
     register: str = "1/minute"
     login: str = "5/minute"
+
+    roles: RoleRateLimit = RoleRateLimit()
 
 
 class RateLimitSettings(BaseModel):
